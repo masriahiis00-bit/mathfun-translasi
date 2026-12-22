@@ -1020,11 +1020,43 @@
       }
     }
 
-    function seedInitialDatabase() {
-      appState.db = {
-        profiles: [
-          {
-            uid: 'teacher-default-01',
+ function seedInitialDatabase() {
+  appState.db = {
+    profiles: [
+      {
+        uid: 'teacher-default-01',
+        name: 'Iis Masriah, M.Pd.',
+        email: 'masriahiis00@gmail.com',
+        passwordHash: '',
+        role: 'TEACHER',
+        className: 'Guru Matematika IX',
+        active: true,
+        createdAt: '2026-12-22T17:59:51.418Z'
+      },
+      { uid: 'student-edric-01', name: 'edric', email: 'edric@gmail.com', passwordHash: '', role: 'STUDENT', className: 'IX-A', active: true },
+      { uid: 'student-irham-02', name: 'Irham', email: 'irham@gmail.com', passwordHash: '', role: 'STUDENT', className: 'IX-A', active: true },
+      { uid: 'student-kholil-03', name: 'Kholil', email: 'kholil@gmail.com', passwordHash: '', role: 'STUDENT', className: 'IX-A', active: true },
+      { uid: 'student-azzam-04', name: 'Azzam', email: 'azzam@gmail.com', passwordHash: '', role: 'STUDENT', className: 'IX-A', active: true },
+      { uid: 'student-shafia-05', name: 'Shafia', email: 'shafia@gmail.com', passwordHash: '', role: 'STUDENT', className: 'IX-A', active: true },
+      { uid: 'student-shanum-06', name: 'Shanum', email: 'shanum@gmail.com', passwordHash: '', role: 'STUDENT', className: 'IX-A', active: true },
+      { uid: 'student-sabian-07', name: 'Sabian', email: 'sabian@gmail.com', passwordHash: '', role: 'STUDENT', className: 'IX-A', active: true },
+      { uid: 'student-syaqif-08', name: 'Syaqif', email: 'syaqif@gmail.com', passwordHash: '', role: 'STUDENT', className: 'IX-A', active: true },
+      { uid: 'student-nailah-09', name: 'Nailah', email: 'nailah@gmail.com', passwordHash: '', role: 'STUDENT', className: 'IX-A', active: true },
+      { uid: 'student-ilham-10', name: 'Ilham', email: 'ilham@gmail.com', passwordHash: '', role: 'STUDENT', className: 'IX-A', active: true },
+      { uid: 'student-isma-11', name: 'Isma', email: 'isma@gmail.com', passwordHash: '', role: 'STUDENT', className: 'IX-A', active: true },
+      { uid: 'student-cello-12', name: 'Cello', email: 'cello@gmail.com', passwordHash: '', role: 'STUDENT', className: 'IX-A', active: true },
+      { uid: 'student-ayu-13', name: 'Ayu', email: 'ayu@gmail.com', passwordHash: '', role: 'STUDENT', className: 'IX-A', active: true },
+      { uid: 'student-nafsha-14', name: 'Nafsha', email: 'nafsha@gmail.com', passwordHash: '', role: 'STUDENT', className: 'IX-A', active: true },
+      { uid: 'student-firdaus-15', name: 'Firdaus', email: 'firdaus@gmail.com', passwordHash: '', role: 'STUDENT', className: 'IX-A', active: true },
+      { uid: 'student-malik-16', name: 'Malik', email: 'malik@gmail.com', passwordHash: '', role: 'STUDENT', className: 'IX-A', active: true },
+      { uid: 'student-ayasha-17', name: 'Ayasha', email: 'ayasha@gmail.com', passwordHash: '', role: 'STUDENT', className: 'IX-A', active: true },
+      { uid: 'student-almeera-18', name: 'Almeera', email: 'almeera@gmail.com', passwordHash: '', role: 'STUDENT', className: 'IX-A', active: true },
+      { uid: 'student-haura-19', name: 'haura', email: 'haura@gmail.com', passwordHash: '', role: 'STUDENT', className: 'IX-A', active: true },
+      { uid: 'student-aruna-20', name: 'Aruna', email: 'aruna@gmail.com', passwordHash: '', role: 'STUDENT', className: 'IX-A', active: true }
+    ]
+  };
+}
+          uid: 'teacher-default-01',
             name: 'Iis Masriah, M.Pd.',
             email: 'masriahiis00@gmail.com',
             passwordHash: 'passwordHash',
